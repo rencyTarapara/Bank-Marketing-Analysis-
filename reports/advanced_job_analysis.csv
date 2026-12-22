@@ -1,0 +1,13 @@
+job,total_customers,subscribers,conversion_rate
+student,875,275.0,31.43
+retired,1718,434.0,25.26
+unemployed,1014,144.0,14.2
+admin.,10419,1351.0,12.97
+management,2924,328.0,11.22
+unknown,330,37.0,11.21
+technician,6739,730.0,10.83
+self-employed,1421,149.0,10.49
+housemaid,1060,106.0,10.0
+entrepreneur,1456,124.0,8.52
+services,3967,323.0,8.14
+blue-collar,9253,638.0,6.9
